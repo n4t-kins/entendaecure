@@ -1,0 +1,251 @@
+/* CORPO */ 
+
+body {
+	font-family: Rubik, sans-serif;
+	color: #EB6D54
+
+
+
+	;
+}
+
+h1, h2, h3 {
+	font-family: Caveat, sans-serif;
+	color: #FC8872;
+	font-size: 50px;
+}
+	
+.botao{
+	color: ;
+	text-decoration: ;
+	padding: ;
+	background-color: ;
+	font-size: ;
+	border-radius: ;
+}
+
+	
+nav {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		background-color: #FC8E79;
+}
+
+nav > a {
+
+
+			text-decoration: none;
+			color: #FFFFFF;
+			font-weight:800;
+			font-size: 100px;
+			font-family: ;
+}
+
+nav ul {
+
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		list-style: none;
+		padding: 0;
+		width: 100%;
+
+}
+
+nav ul li {
+
+			text-align: center;
+			width: 100%;
+
+}
+
+nav ul li a {
+
+			display: inline-block;
+			padding: 10px 0;
+			width: 100%;
+			text-decoration: none;
+			color: ;
+}
+
+
+header {
+
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		background-image: ;
+		background-size: ;
+		background-repeat: no-repeat;
+		background-position: center;
+		color: ;
+		text-align: center;
+		padding: 20px;
+
+}
+
+header h1{
+
+	color: ;	
+}
+
+header p{
+	margin-bottom: 2em;
+	font-size: 20px;
+
+}
+
+#curiosidades {
+	font-size: 20px;
+	margin-bottom: 2em;
+	text-align: center;
+}
+
+#sobre {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding: 10px 10px 20px 20px;
+		background-color: 00000;
+		color: ;
+}
+
+#sobre p {
+	margin-bottom: 2.5em;
+	font-size: 20px;
+
+}
+
+
+#sobre .botao {
+	background-color: ;
+	color: ;
+	font-size: 20px;
+}
+
+#servicos {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: ;
+}
+
+#servicos div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	margin-top: ;
+}
+
+#fotos {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-top: ;
+}
+
+#fotos h2 {
+	margin-bottom: ;
+}
+
+#fotos img {
+	width: ;
+}
+
+#contato {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: ;
+}
+
+#contato h2 {
+	color: ;
+}
+
+footer {
+	text-align: center;
+	padding: ;
+	background-color: ;
+	color: ;
+}
+
+footer a {
+	text-decoration: none;
+	color: ;
+}
+
+@media screen and (min-width: ) {
+
+	nav {
+		flex-direction: row;
+		justify-content: space-around;
+	}
+	nav ul {
+		flex-direction: row;
+		width: ;
+	}
+
+	header {
+		height: ;
+		height: ;
+		justify-content: center;
+	}
+
+	#sobre {
+		height: ;
+		height: ;
+		justify-content: center;
+		min-height: ;
+
+		#curiosidades {
+			flex-direction: row;
+			flex-wrap: wrap;
+			align-items: flex-start;
+			max-width: ;
+			margin: auto;
+		}
+
+		#curiosidades h2 {
+			text-align: center;
+			width: ;
+		}
+
+		#curiosidades div {
+			text-align: center;
+			width: ;
+			padding: ;
+		}
+
+		#fotos {
+			flex-direction: row;
+			flex-wrap: wrap;
+		}
+
+		#fotos h2 {
+			width: ;
+			text-align: center;
+		}
+
+		#fotos img {
+			width: ;
+		}
+
+		#contato {
+			flex-direction: row;
+			flex-wrap: wrap;
+			justify-content: space-around;
+			max-width: ;
+			margin: auto;
+		}
+
+		#contato h2, #contato p {
+			width: ;
+		}
+	}
+
+}
